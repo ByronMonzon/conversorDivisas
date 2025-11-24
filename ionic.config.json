@@ -1,0 +1,7 @@
+{
+  "name": "conversorDivisas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
